@@ -15,6 +15,26 @@ Run commands from the repository root in a Python virtual environment. Use a Pyt
 - `python -m ruff check <path>` lints a changed Python file or directory. `python -m black <path>` formats it.
 - `python -m pytest tests/test_archive_artifacts.py tests/test_archive_retirement.py` runs the archive and retirement regressions against temporary files.
 
+## Nibi SSH and Git Sync
+
+The Nibi checkout is `/home/shouyu/projects/def-aucoin/shouyu/virus-genome-extrapolation` on `shouyu@nibi.alliancecan.ca`. From WSL, check the shared SSH master at `~/.ssh/nibi-codex-live.sock` before opening a new connection. The second command reuses the master to inspect the Nibi checkout.
+
+```bash
+ssh -S ~/.ssh/nibi-codex-live.sock -O check shouyu@nibi.alliancecan.ca &&
+  ssh -S ~/.ssh/nibi-codex-live.sock -o ControlMaster=no -o BatchMode=yes \
+    shouyu@nibi.alliancecan.ca \
+    'cd /home/shouyu/projects/def-aucoin/shouyu/virus-genome-extrapolation &&
+     git status --short --branch && git remote -v && git rev-parse HEAD'
+```
+
+If the master is unavailable, check any alternate socket path the user supplied. Otherwise, the user can start a new master from a WSL terminal and complete MFA there. If a stale socket occupies the path, use a fresh socket filename for the new master and for subsequent checks and connections.
+
+```bash
+ssh -M -S ~/.ssh/nibi-codex-live.sock -o ControlPersist=1h -N shouyu@nibi.alliancecan.ca
+```
+
+For Git sync, the canonical `origin` on both machines is `git@github.com:yanshouyu/baculovirus-encoder-adaptation.git`. Check the branch, working tree, and remote URL on both checkouts, then run `git fetch origin` in each. Compare `git rev-parse HEAD origin/main` on both sides and confirm that `origin/main` is the intended revision. On a clean `main` checkout that is behind that revision, use `git merge --ff-only --no-overwrite-ignore origin/main`. Review local-only commits or working-tree changes before advancing either checkout. Verify the result with `git status --short --branch` and `git rev-parse HEAD` on both machines. Use Git for tracked changes and preserve machine-local run outputs and other ignored files.
+
 ## Style and Testing
 
 Indent Python with four spaces. Use `snake_case` for modules, functions, and variables, and `PascalCase` for classes. Ruff and Black share a 100-character line length and target Python 3.10 syntax. Strip notebook outputs with `nbstripout` before committing.
