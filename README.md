@@ -1,4 +1,4 @@
-# virus-genome-extrapolation
+# baculovirus-encoder-adaptation
 
 This began as an ECE657D course project probing frozen Nucleotide Transformer representations on human promoter and AcMNPV TSS classification. The continuation goal is a publishable, reproducible study of generalization.
 
