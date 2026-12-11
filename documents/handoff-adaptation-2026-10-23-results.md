@@ -1,6 +1,6 @@
 # Completed handoff — October 23, 2026
 
-The authorized two-hour window began October 24 at 01:43:37 UTC (October 23, 21:43:37 Toronto); deadline 03:43:37 UTC. All experiments, analysis and verification finished by 02:50 UTC; final documentation and repository synchronization followed within the window. This supersedes handoff-adaptation-2026-10-23-progress.md.
+The authorized two-hour window began October 24 at 01:43:37 UTC (October 23, 21:43:37 Toronto); deadline 03:43:37 UTC. All experiments, analysis and verification finished by 02:50 UTC; final documentation and repository synchronization followed within the window.
 
 Read [the complete report](adaptation-2026-10-23/README.md) and [reproduction instructions](adaptation-2026-10-23/reproduction.md).
 

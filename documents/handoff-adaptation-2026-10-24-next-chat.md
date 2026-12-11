@@ -2,7 +2,7 @@
 
 # New-chat instructions — interpret the completed October 24 study
 
-Saved October 24, 2026 (America/Toronto). This supersedes handoff-adaptation-2026-10-24-progress.md for current status. The user requested a saved next-step plan so work can continue in a new chat. Do not restart training or redo completed GPU work merely because the old handoff says jobs were running.
+Saved October 24, 2026 (America/Toronto). This historical handoff records the plan for interpreting the completed runs. See the [final report](final-report-2026-10-26/report.md) for the finished study.
 
 ## Objective and authorized scope for the next chat
 
