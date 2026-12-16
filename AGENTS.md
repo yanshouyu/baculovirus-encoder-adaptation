@@ -7,6 +7,12 @@
 - `data/` is organized into `raw/`, `interim/`, and `processed/`. Track curated inputs and versioned exports according to the allowlist in `.gitignore`. Keep generated run output under the ignored `runs/` directory.
 - `notebooks/` holds exploratory analysis. `documents/` holds dated reports, supporting evidence, and recovery notes.
 
+## Manuscript Preparation
+
+- When present, `manuscript/` is an independent Overleaf Git checkout. Use `git -C manuscript` for its Git operations. Keep it and `manuscript-notes/` out of the research repository and its Nibi sync.
+- Preserve the supplied template, journal style, and collaborators' edits. Check for changes before editing. Coordinate moves or renames during review because they can detach Overleaf comments. Push to Overleaf only when explicitly requested.
+- Keep private drafts, review notes, and build output in `manuscript-notes/`. Verify quantitative claims against the evidence indexed in `documents/final-report-2026-10-26/reproducibility.md`. Flag unsupported claims and unverified references for review.
+
 ## Development Commands
 
 Run commands from the repository root in a Python virtual environment. Use a Python version that satisfies `pyproject.toml` and its dependency requirements.
