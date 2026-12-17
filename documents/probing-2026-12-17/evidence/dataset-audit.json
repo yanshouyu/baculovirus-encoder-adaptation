@@ -1,0 +1,31 @@
+{
+  "policy": "same-strand overlap and duplicate/group leakage prohibited; opposite-strand overlap allowed",
+  "splits": {
+    "train": {
+      "rows": 310,
+      "labels": {
+        "1": 162,
+        "0": 148
+      },
+      "lengths": {
+        "300": 310
+      },
+      "sha256": "15bcd23757a2d4312fa4e9be2d42bedc6e980b7e4584855c9dd42d506959c000"
+    },
+    "test": {
+      "rows": 78,
+      "labels": {
+        "1": 41,
+        "0": 37
+      },
+      "lengths": {
+        "300": 78
+      },
+      "sha256": "79e1bbc5bd022c1467e14a41412af5be2e63030204609fcc4b89a4cdf4b3553d"
+    }
+  },
+  "duplicate_identifiers": 0,
+  "violations": [],
+  "label_errors": [],
+  "allowed_opposite_strand_overlap_pairs": 37
+}

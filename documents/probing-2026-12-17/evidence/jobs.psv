@@ -1,0 +1,4 @@
+JobID|JobName|Account|State|Partition|AllocCPUS|ReqMem|ElapsedRaw|Submit|Start|End|ExitCode|NodeList
+30570006|v3-train|def-aucoin_gpu|CANCELLED by 3157367|gpubase_bygpu_b1,gpubackfill|0|32G|0|2026-12-17T16:04:04|None|2026-12-17T16:05:40|0:0|None assigned
+30570087|v3-train-cpu|def-aucoin_cpu|COMPLETED|cpubase_bycore_b1|32|48G|278|2026-12-17T16:06:12|2026-12-17T16:06:40|2026-12-17T16:11:18|0:0|c126
+30570586|v3-test-cpu|def-aucoin_cpu|COMPLETED|cpubase_bycore_b1|32|48G|542|2026-12-17T16:11:55|2026-12-17T16:13:55|2026-12-17T16:22:57|0:0|c20

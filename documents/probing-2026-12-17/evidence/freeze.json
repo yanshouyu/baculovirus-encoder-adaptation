@@ -1,0 +1,601 @@
+{
+  "start": "2026-12-17T16:06:55.252661+00:00",
+  "frozen": "2026-12-17T16:11:16.143928+00:00",
+  "job": "30570087",
+  "inputs": {
+    "files": {
+      "documents/probing-2026-12-17/protocol.md": "8d080ec0b08817c0e362abe6e2b05de65c8bdc32004183f3ef340292e613cb3a",
+      "documents/adaptation-2026-10-24/results/run-metadata.json": "6ac90ed38b02c8f945ad016668649409e8f58a30061fd015b86f26ebf4446ebf",
+      "documents/adaptation-2026-10-21/sources.json": "ed11ce1eb5d807ec622340f79af9fe8edcdfa7a1d9a032e65eeb33919ba14272",
+      "data/processed/clean_v3/manifest.json": "b430803a7d768bfb5ebe27387bd1a7d95f5a256e30228ae1eca7ff3b51501903",
+      "src/baculo_tss_probe/models.py": "85d4b5c23b2234e0fe949498b73f0e82ee788a861e85e9ebfe5227d2c25e9f6c",
+      "src/baculo_adapt/masking.py": "3c776076796c913b0d25c0203f6eb0c90bbd58660b7ee32e15c43446eb48ea2d",
+      "src/baculo_adapt/retention.py": "5b03406c61b868912ab321eeab8c80d4b1132a9084d82a93b964ddb2b4970dde",
+      "scripts/clean_v3_study.py": "9b0dc8a4e1ec50625baa0e22a732ac51f59ce1985d9f7a6366b2ce7d97ba943f",
+      "scripts/probe_clean_v3.py": "adf92270e6b1d5427dfd9d05f7b08a946798470012493e97b12ef4b662eac4c3",
+      "scripts/score_clean_v3.py": "c2ff90952c3f7d40793fefa31c93766f30f3b358ca771c1c6586451bf0261c1e",
+      "scripts/probe_clean_v3.slurm": "bad73bcf2011866c470bce1d4c62d6fe2223b41b33f5d4f49a0fdefdc384da53",
+      "scripts/extract_test_duration.py": "09260f7bcb76c21c4373ccb9cbc20f9a33c5e3143176d4c6ac1a2913f31dae95",
+      "scripts/analyze_validation_readouts.py": "2217588f0d9a2266c3baf160c21a78f29f0b42d73be872e358431fe8a01cf7e0",
+      "scripts/evaluate_controlled_adaptation.py": "9faf5cc87f5c1a3cd4e8e56b62833740f9aab0afe2ce5babc30198f496e1f48a",
+      "scripts/run_sequence_baselines.py": "abf48639eecee0e18a0f0d2d62050de8ed7b6120eea0be3bff0d2e1876b0ac1b"
+    },
+    "versions": {
+      "torch": "2.10.0+computecanada",
+      "transformers": "5.3.0+computecanada",
+      "numpy": "2.4.2+computecanada",
+      "scipy": "1.17.0+computecanada",
+      "scikit-learn": "1.8.0+computecanada",
+      "safetensors": "0.7.0+computecanada"
+    },
+    "splits": {
+      "train": {
+        "rows": 310,
+        "labels": {
+          "0": 148,
+          "1": 162
+        },
+        "groups": 255,
+        "rows_by_clean_v2_split": {
+          "test": 64,
+          "train": 185,
+          "validation": 61
+        },
+        "sha256": "15bcd23757a2d4312fa4e9be2d42bedc6e980b7e4584855c9dd42d506959c000",
+        "fasta_sha256": "cbce42d2a8f6d56746028172812bafbdcfc1237dc0a7c00dbf725719c1662cc5"
+      },
+      "test": {
+        "rows": 78,
+        "labels": {
+          "0": 37,
+          "1": 41
+        },
+        "groups": 64,
+        "rows_by_clean_v2_split": {
+          "test": 14,
+          "train": 48,
+          "validation": 16
+        },
+        "sha256": "79e1bbc5bd022c1467e14a41412af5be2e63030204609fcc4b89a4cdf4b3553d",
+        "fasta_sha256": "257ac261572dd73bedc646542500ebfb5cc58854caea008e95f14d74f5504fa0"
+      }
+    },
+    "panel": {
+      "100m_before": {
+        "size": "100m",
+        "source": {
+          "source": "InstaDeepAI/nucleotide-transformer-v2-100m-multi-species",
+          "revision": "f34324c6fde36a4f635f0f1f06cac5d25acd6798"
+        }
+      },
+      "100m-full-baculo-seed42-budget512": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          512
+        ],
+        "step": 512,
+        "sha256": "7da598e726e3ac6c5a6bce55c91f760d7bc1378d22e65f0c5628d1bc876fc1e9",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed42/budget-512/selected_state.pt"
+      },
+      "100m-full-baculo-seed42-budget1024": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          1024
+        ],
+        "step": 1024,
+        "sha256": "45f068951cff24be7da6e8fc8d49abcf9069ced5a162bfca517601314714ed7a",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed42/budget-1024/selected_state.pt"
+      },
+      "100m-full-baculo-seed42-budget2048": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          2048
+        ],
+        "step": 2048,
+        "sha256": "81cd5f40450f6be6e544cff84b604faeed16eb50588e8e3f64ab5af5729baab5",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed42/budget-2048/selected_state.pt"
+      },
+      "100m-full-baculo-seed42-budget4096": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          4096
+        ],
+        "step": 3584,
+        "sha256": "697d72c6f00089ace85a8d0d5d52f2fc920245fc6c8825d0f42dec19c87f9e1d",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed42/budget-4096/selected_state.pt"
+      },
+      "100m-full-baculo-seed43-budget512": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          512
+        ],
+        "step": 512,
+        "sha256": "6ee2b934b6c327393008b01c43b21a2f17e9840feb17ea69e2d9d38b65248afd",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed43/budget-512/selected_state.pt"
+      },
+      "100m-full-baculo-seed43-budget1024": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          1024
+        ],
+        "step": 1024,
+        "sha256": "41df0343872ec740c61ea2b83907a135a826bc7a195e2c58de836212bbc3023f",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed43/budget-1024/selected_state.pt"
+      },
+      "100m-full-baculo-seed43-budget2048": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          2048
+        ],
+        "step": 2048,
+        "sha256": "149c22671aa942df1fc1cdfeb6beab9ce2ca68a9645d6c5bd7e2ec9a243e488e",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed43/budget-2048/selected_state.pt"
+      },
+      "100m-full-baculo-seed43-budget4096": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          4096
+        ],
+        "step": 4096,
+        "sha256": "31b3db736fcd3699fe55ee335de9e7ffc34fab749895011ce53d94dfab40c9c6",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed43/budget-4096/selected_state.pt"
+      },
+      "100m-full-baculo-seed44-budget512": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          512
+        ],
+        "step": 512,
+        "sha256": "d07924c7c697e6f9188014c76a9ddbf1dd3ab91679d6932b484b981094d1c76d",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed44/budget-512/selected_state.pt"
+      },
+      "100m-full-baculo-seed44-budget1024": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          1024
+        ],
+        "step": 1024,
+        "sha256": "da03ef37eb47ff15caee46fecd1cabaf8d200fa668e82f8b26862e43be9f4a36",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed44/budget-1024/selected_state.pt"
+      },
+      "100m-full-baculo-seed44-budget2048": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          2048
+        ],
+        "step": 2048,
+        "sha256": "36537570c412aebd880756f9c44c48ac1ac0a75ada7108e69c0eb7cb7994942a",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed44/budget-2048/selected_state.pt"
+      },
+      "100m-full-baculo-seed44-budget4096": {
+        "size": "100m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          4096
+        ],
+        "step": 4096,
+        "sha256": "22c4d161c937b127994b144003fcfd8a9d36ffd1c3841bc7c1f0ceae9e451e29",
+        "path": "runs/2026-10-24/scientific/100m-full-baculo-seed44/budget-4096/selected_state.pt"
+      },
+      "100m-full-general-seed42-budget4096": {
+        "size": "100m",
+        "arm": "general",
+        "seed": 42,
+        "budgets": [
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "step": 128,
+        "sha256": "99dd8e2589bd133a42d138844ceb799cace7e1fbb26566db33bb24974bc79ff8",
+        "path": "runs/2026-10-24/scientific/100m-full-general-seed42/budget-4096/selected_state.pt"
+      },
+      "100m-full-general-seed43-budget4096": {
+        "size": "100m",
+        "arm": "general",
+        "seed": 43,
+        "budgets": [
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "step": 128,
+        "sha256": "3517d7e7d987cfe52c13ef4b786ae0eb18732c42500e776baf342ca0ff73666e",
+        "path": "runs/2026-10-24/scientific/100m-full-general-seed43/budget-4096/selected_state.pt"
+      },
+      "100m-full-general-seed44-budget4096": {
+        "size": "100m",
+        "arm": "general",
+        "seed": 44,
+        "budgets": [
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "step": 256,
+        "sha256": "b1cdcafe9421d93974989ced0ddd8dabd3097c6b9eb88a2d77a487a0c9a664ad",
+        "path": "runs/2026-10-24/scientific/100m-full-general-seed44/budget-4096/selected_state.pt"
+      },
+      "500m_before": {
+        "size": "500m",
+        "source": {
+          "source": "InstaDeepAI/nucleotide-transformer-v2-500m-multi-species",
+          "revision": "06615c1660c892fc199840c18123f8385b3542a8"
+        }
+      },
+      "500m-full-baculo-seed42-budget512": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          512
+        ],
+        "step": 512,
+        "sha256": "38ed1d800f9f02682b2d6f2d3a28ea3624d4bdd90a83129372390fbcc2989cc9",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed42/budget-512/selected_state.pt"
+      },
+      "500m-full-baculo-seed42-budget1024": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          1024
+        ],
+        "step": 1024,
+        "sha256": "b11434b9af317a6c6a51762a0d0f2afbbb25fb12f5b8b81e3a5d2ad39f0b271e",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed42/budget-1024/selected_state.pt"
+      },
+      "500m-full-baculo-seed42-budget2048": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          2048
+        ],
+        "step": 2048,
+        "sha256": "cd5507e32a7cd62d5f10b3fd02c20a3ec9c7aea40eb50048570068c7ecacda59",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed42/budget-2048/selected_state.pt"
+      },
+      "500m-full-baculo-seed42-budget4096": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 42,
+        "budgets": [
+          4096
+        ],
+        "step": 4096,
+        "sha256": "59e3102f5eebfc451c774d19606461b030103bfe0153991fdbcf5e04820db9a8",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed42/budget-4096/selected_state.pt"
+      },
+      "500m-full-baculo-seed43-budget512": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          512
+        ],
+        "step": 512,
+        "sha256": "72046cbb62eb902db7e8476a3801589a47388723be62c3260b9255e8c070956f",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed43/budget-512/selected_state.pt"
+      },
+      "500m-full-baculo-seed43-budget1024": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          1024
+        ],
+        "step": 1024,
+        "sha256": "5aba3f2504d9eaa69ad6f379d32639c86ce4424016cceb8299fdf35fc5e15da4",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed43/budget-1024/selected_state.pt"
+      },
+      "500m-full-baculo-seed43-budget2048": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          2048
+        ],
+        "step": 2048,
+        "sha256": "aea18f2ae1855434209c0720f837982a5c4dfbc5405284100c632dce31d0f998",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed43/budget-2048/selected_state.pt"
+      },
+      "500m-full-baculo-seed43-budget4096": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 43,
+        "budgets": [
+          4096
+        ],
+        "step": 4096,
+        "sha256": "33c9c9c98bcd973d6698b1af7b04984e679561442d3b5180a62ce3e4e74cbd76",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed43/budget-4096/selected_state.pt"
+      },
+      "500m-full-baculo-seed44-budget512": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          512
+        ],
+        "step": 512,
+        "sha256": "1c21ab2869f5d9f7414b8f3bc2d55a25b06c1ba87772c6a8fd018211864b79ff",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed44/budget-512/selected_state.pt"
+      },
+      "500m-full-baculo-seed44-budget1024": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          1024
+        ],
+        "step": 1024,
+        "sha256": "eedfe27505723a9c1c0103aa8f5c7aa1dafb1aa32f4fecafb1261d9420e4cc92",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed44/budget-1024/selected_state.pt"
+      },
+      "500m-full-baculo-seed44-budget2048": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          2048
+        ],
+        "step": 2048,
+        "sha256": "edc93c125955a01aa9666f89b1707c02cd64a60a4dd5991bfe8df342636d8fe7",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed44/budget-2048/selected_state.pt"
+      },
+      "500m-full-baculo-seed44-budget4096": {
+        "size": "500m",
+        "arm": "baculo",
+        "seed": 44,
+        "budgets": [
+          4096
+        ],
+        "step": 4096,
+        "sha256": "2ec1d379a614d5f9a24b6caeb02af23f7e75fbd38574e221c96739993d7d56f6",
+        "path": "runs/2026-10-24/scientific/500m-full-baculo-seed44/budget-4096/selected_state.pt"
+      },
+      "500m-full-general-seed42-budget4096": {
+        "size": "500m",
+        "arm": "general",
+        "seed": 42,
+        "budgets": [
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "step": 256,
+        "sha256": "0cd4f04ff4d8f08521ac6aec1a4b70673e1443bc00be77cbda5a249165952bc8",
+        "path": "runs/2026-10-24/scientific/500m-full-general-seed42/budget-4096/selected_state.pt"
+      },
+      "500m-full-general-seed43-budget4096": {
+        "size": "500m",
+        "arm": "general",
+        "seed": 43,
+        "budgets": [
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "step": 128,
+        "sha256": "ee667d1347eb57e60cad7c495b1b5d5fbe6ee2ca54db3aeb33cd669bc07d05f7",
+        "path": "runs/2026-10-24/scientific/500m-full-general-seed43/budget-4096/selected_state.pt"
+      },
+      "500m-full-general-seed44-budget4096": {
+        "size": "500m",
+        "arm": "general",
+        "seed": 44,
+        "budgets": [
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "step": 128,
+        "sha256": "aa4f2eab1852c238b32b6d08320cb683352f0977c4c5706f013b195297c6733a",
+        "path": "runs/2026-10-24/scientific/500m-full-general-seed44/budget-4096/selected_state.pt"
+      }
+    }
+  },
+  "heads": {
+    "100m_before": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed42-budget512": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed42-budget1024": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed42-budget2048": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed42-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed43-budget512": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed43-budget1024": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed43-budget2048": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed43-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed44-budget512": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed44-budget1024": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed44-budget2048": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-baculo-seed44-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-general-seed42-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-general-seed43-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "100m-full-general-seed44-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m_before": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed42-budget512": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed42-budget1024": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed42-budget2048": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed42-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed43-budget512": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed43-budget1024": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed43-budget2048": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed43-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed44-budget512": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed44-budget1024": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed44-budget2048": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-baculo-seed44-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-general-seed42-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-general-seed43-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "500m-full-general-seed44-budget4096": {
+      "C": 0.01,
+      "pooling": "mean"
+    },
+    "kmer": {
+      "C": 0.01,
+      "pooling": null
+    }
+  },
+  "threshold": 0.5,
+  "files": {
+    "folds.json": "bc0779647d37f182594c6375f1a9f146a8dfe0ec5f979aefde4dbc3f4e73f844",
+    "heads/100m-full-baculo-seed42-budget1024.npz": "e0ae2eeba2efe589fd94b3b69f2618f979c2b0ed771cb13252366b1db8cbda6a",
+    "heads/100m-full-baculo-seed42-budget2048.npz": "cfa12215780c76e7f84b8f171a44ec5245ac1fe9c89843c57ff82da4a898eb6b",
+    "heads/100m-full-baculo-seed42-budget4096.npz": "1bf7809008099c752ecd1a9a7ff49b2f6fe9d789f111c96556b046fd974184a0",
+    "heads/100m-full-baculo-seed42-budget512.npz": "fd10346c780ad9d2f9f0e823b8570d3049976979cf82640dec0bcf8dd58150f4",
+    "heads/100m-full-baculo-seed43-budget1024.npz": "ab0abb6c4d603b8665c9ea016a1a9db3aefcd9c7c377b4c919bfeab7a159d1ef",
+    "heads/100m-full-baculo-seed43-budget2048.npz": "485fe881db7a142ba8143dd4a47a88a302426fe2ce1cf025f0624e6dac44d4a3",
+    "heads/100m-full-baculo-seed43-budget4096.npz": "0790fd9d1d59959b7bad04df7abc07e5509541c10f0ef37115c77e01afd9ccc4",
+    "heads/100m-full-baculo-seed43-budget512.npz": "1dc978cf56920feb0753f7bb6eabbfb9bc4df9d943fabef8a559e73a92d6a90a",
+    "heads/100m-full-baculo-seed44-budget1024.npz": "2b6b796d2ea1310eb5505bccd3d52e61ab680aad45bc5955fd31f4e2f600d429",
+    "heads/100m-full-baculo-seed44-budget2048.npz": "0d346026648d97c6208f0edf8a58a5ab4a30e48d20116cad3260f8d73fb86b18",
+    "heads/100m-full-baculo-seed44-budget4096.npz": "1914bc8c4690e876c790b6bab66574529cd74d489c3cbd170cf1b2a58ca8a817",
+    "heads/100m-full-baculo-seed44-budget512.npz": "0cfd27a5653ccc54f945b01ec6f134fc9b5187a8f2e200fb3eda0addc829b646",
+    "heads/100m-full-general-seed42-budget4096.npz": "d70c748e4708778b42148f9c02e79e12a1477138bc1e55c82bbea9c3e360c38a",
+    "heads/100m-full-general-seed43-budget4096.npz": "8f2a4a63d15e613f542434e5161b4e4fc2c3effd4938423d14f158d80e9ca004",
+    "heads/100m-full-general-seed44-budget4096.npz": "ae9332f739409d93c04d27dc4a079a950a4c8c5b4f22a9b1cb967b9c15ce4eb1",
+    "heads/100m_before.npz": "80a9e5d34ebec16461c41cc5d519dc7f5d8ef4f971e45f95992a8f115d6c21b8",
+    "heads/500m-full-baculo-seed42-budget1024.npz": "d026bb09c61276c7916c267fa081acdab19877c47952169e3d9471a2433b1233",
+    "heads/500m-full-baculo-seed42-budget2048.npz": "232bb4aa68af95c53778a7370c3e05d6e83234eb70ff1a49574745ca3aec647c",
+    "heads/500m-full-baculo-seed42-budget4096.npz": "1fd8ec5ac97aca7df5b1b7849671f2bd6e248f599b4e69eed8b40e862898dfef",
+    "heads/500m-full-baculo-seed42-budget512.npz": "f882629729a2cfc751673cb4fb1b7cd1c742a8054f80f1226050cd258838a417",
+    "heads/500m-full-baculo-seed43-budget1024.npz": "3de386de845d74183e28e50eb1b26f9cee13bbc0e18cefb79bdf7f13e9364acc",
+    "heads/500m-full-baculo-seed43-budget2048.npz": "340729273760a0ae9b6354776e88d57e0ccd9ff338d8e3e05648f37d28a3dc5e",
+    "heads/500m-full-baculo-seed43-budget4096.npz": "f8dbd7903550783c5e1045e96d2b70826c4e451f8eeb6482484f3a31fcfb940a",
+    "heads/500m-full-baculo-seed43-budget512.npz": "50eded1ef88c1b900df59fa9f951981c92483a5d19f5f8910742079e8c2efc5d",
+    "heads/500m-full-baculo-seed44-budget1024.npz": "174b86141ad447cfb23f915b16700c851b6c556e2b3272c462b5589b25a98b6d",
+    "heads/500m-full-baculo-seed44-budget2048.npz": "7adcf853fe3025a51677970192fdb809e4cf3afb350f08ed436104f7092128b4",
+    "heads/500m-full-baculo-seed44-budget4096.npz": "ca1f878bed20e7f3dce2b17a9356738f7c610fa6e9a7c122b24e0dd75540716e",
+    "heads/500m-full-baculo-seed44-budget512.npz": "1aca4a7d42fa88c29ceeaae32e53a8e51cb0385f5781700de59f97eccc79d1f6",
+    "heads/500m-full-general-seed42-budget4096.npz": "276461858d4e2d5efdfdaf6d63272643220809cbbbbccc6b464dae8a9265ae42",
+    "heads/500m-full-general-seed43-budget4096.npz": "a7756e7469bd14762eae73eefbc54231608564828fc3bdb9e1bc52eec47d0899",
+    "heads/500m-full-general-seed44-budget4096.npz": "9f68e59d761f5bffe5825a5cbd11bf31f650adeee1a9541ac7eef13b50f6eb7c",
+    "heads/500m_before.npz": "b340780f91060d230f7e882db6dc597574f48d28ed30aa69fc7f22ceab8cbfc2",
+    "heads/kmer.npz": "94d63bb3fad39a5faea5a43c8bc9f14e8d47222c700ad0c3635a6b5dec325fb4",
+    "selection.json": "6a245cb334ca2c8f1f7236d08410336af8789cfabb8183cf186d1cfeed497e55",
+    "train-extraction.json": "e723e7d499516d57fc62c7726f7692975cc9012ea223de24780e848e0559f7b6"
+  }
+}

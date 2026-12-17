@@ -1,0 +1,183 @@
+{
+  "freeze_sha256": "1eb85053f5e50de9541399402306ab8f604aead4390baefcf16127492e44e508",
+  "verifier_sha256": "4db295ce6b87b5c32be624901afa2d0c128221fd91e4ee10670cf55194804388",
+  "train": {
+    "heads": 33,
+    "training_scalers_verified": true,
+    "grouped_folds_and_choices_verified": true,
+    "archive_training_overlap": 246,
+    "archive_max_abs": {
+      "100m_before": {
+        "cls": 1.9550323486328125e-05,
+        "mean": 4.291534423828125e-06
+      },
+      "100m-full-baculo-seed42-budget512": {
+        "cls": 3.6835670471191406e-05,
+        "mean": 8.106231689453125e-06
+      },
+      "100m-full-baculo-seed42-budget1024": {
+        "cls": 2.4318695068359375e-05,
+        "mean": 5.7220458984375e-06
+      },
+      "100m-full-baculo-seed42-budget2048": {
+        "cls": 2.2649765014648438e-05,
+        "mean": 9.059906005859375e-06
+      },
+      "100m-full-baculo-seed42-budget4096": {
+        "cls": 2.2530555725097656e-05,
+        "mean": 7.152557373046875e-06
+      },
+      "100m-full-baculo-seed43-budget512": {
+        "cls": 2.467632293701172e-05,
+        "mean": 1.055002212524414e-05
+      },
+      "100m-full-baculo-seed43-budget1024": {
+        "cls": 1.8496066331863403e-05,
+        "mean": 6.198883056640625e-06
+      },
+      "100m-full-baculo-seed43-budget2048": {
+        "cls": 4.0143728256225586e-05,
+        "mean": 1.0728836059570312e-05
+      },
+      "100m-full-baculo-seed43-budget4096": {
+        "cls": 1.9371509552001953e-05,
+        "mean": 7.152557373046875e-06
+      },
+      "100m-full-baculo-seed44-budget512": {
+        "cls": 2.2411346435546875e-05,
+        "mean": 4.947185516357422e-06
+      },
+      "100m-full-baculo-seed44-budget1024": {
+        "cls": 3.8623809814453125e-05,
+        "mean": 1.049041748046875e-05
+      },
+      "100m-full-baculo-seed44-budget2048": {
+        "cls": 2.5272369384765625e-05,
+        "mean": 4.887580871582031e-06
+      },
+      "100m-full-baculo-seed44-budget4096": {
+        "cls": 2.384185791015625e-05,
+        "mean": 8.106231689453125e-06
+      },
+      "100m-full-general-seed42-budget4096": {
+        "cls": 1.537799835205078e-05,
+        "mean": 5.4836273193359375e-06
+      },
+      "100m-full-general-seed43-budget4096": {
+        "cls": 1.9311904907226562e-05,
+        "mean": 4.291534423828125e-06
+      },
+      "100m-full-general-seed44-budget4096": {
+        "cls": 2.2292137145996094e-05,
+        "mean": 5.4836273193359375e-06
+      },
+      "500m_before": {
+        "cls": 3.0517578125e-05,
+        "mean": 1.52587890625e-05
+      },
+      "500m-full-baculo-seed42-budget512": {
+        "cls": 7.343292236328125e-05,
+        "mean": 1.4871358871459961e-05
+      },
+      "500m-full-baculo-seed42-budget1024": {
+        "cls": 0.00012063980102539062,
+        "mean": 2.2172927856445312e-05
+      },
+      "500m-full-baculo-seed42-budget2048": {
+        "cls": 4.0531158447265625e-05,
+        "mean": 2.8848648071289062e-05
+      },
+      "500m-full-baculo-seed42-budget4096": {
+        "cls": 5.4188072681427e-05,
+        "mean": 4.575215280056e-05
+      },
+      "500m-full-baculo-seed43-budget512": {
+        "cls": 6.771087646484375e-05,
+        "mean": 3.1694769859313965e-05
+      },
+      "500m-full-baculo-seed43-budget1024": {
+        "cls": 6.198883056640625e-05,
+        "mean": 1.7091631889343262e-05
+      },
+      "500m-full-baculo-seed43-budget2048": {
+        "cls": 6.364285945892334e-05,
+        "mean": 2.574920654296875e-05
+      },
+      "500m-full-baculo-seed43-budget4096": {
+        "cls": 7.343292236328125e-05,
+        "mean": 1.5020370483398438e-05
+      },
+      "500m-full-baculo-seed44-budget512": {
+        "cls": 4.374980926513672e-05,
+        "mean": 2.1614134311676025e-05
+      },
+      "500m-full-baculo-seed44-budget1024": {
+        "cls": 6.67572021484375e-05,
+        "mean": 2.396106719970703e-05
+      },
+      "500m-full-baculo-seed44-budget2048": {
+        "cls": 5.4016709327697754e-05,
+        "mean": 3.0957162380218506e-05
+      },
+      "500m-full-baculo-seed44-budget4096": {
+        "cls": 6.103515625e-05,
+        "mean": 1.800060272216797e-05
+      },
+      "500m-full-general-seed42-budget4096": {
+        "cls": 0.00020182132720947266,
+        "mean": 5.6117773056030273e-05
+      },
+      "500m-full-general-seed43-budget4096": {
+        "cls": 0.00013756752014160156,
+        "mean": 3.8623809814453125e-05
+      },
+      "500m-full-general-seed44-budget4096": {
+        "cls": 5.221366882324219e-05,
+        "mean": 2.3245811462402344e-05
+      }
+    }
+  },
+  "test": {
+    "probabilities": 2574,
+    "max_abs": 2.220446049250313e-16,
+    "errors": {
+      "100m_before": 2.220446049250313e-16,
+      "100m-full-baculo-seed42-budget512": 1.1102230246251565e-16,
+      "100m-full-baculo-seed42-budget1024": 2.220446049250313e-16,
+      "100m-full-baculo-seed42-budget2048": 1.1102230246251565e-16,
+      "100m-full-baculo-seed42-budget4096": 2.220446049250313e-16,
+      "100m-full-baculo-seed43-budget512": 2.220446049250313e-16,
+      "100m-full-baculo-seed43-budget1024": 1.3877787807814457e-16,
+      "100m-full-baculo-seed43-budget2048": 1.1102230246251565e-16,
+      "100m-full-baculo-seed43-budget4096": 2.220446049250313e-16,
+      "100m-full-baculo-seed44-budget512": 2.220446049250313e-16,
+      "100m-full-baculo-seed44-budget1024": 2.220446049250313e-16,
+      "100m-full-baculo-seed44-budget2048": 2.220446049250313e-16,
+      "100m-full-baculo-seed44-budget4096": 1.1102230246251565e-16,
+      "100m-full-general-seed42-budget4096": 1.1102230246251565e-16,
+      "100m-full-general-seed43-budget4096": 1.6653345369377348e-16,
+      "100m-full-general-seed44-budget4096": 2.220446049250313e-16,
+      "500m_before": 2.220446049250313e-16,
+      "500m-full-baculo-seed42-budget512": 2.220446049250313e-16,
+      "500m-full-baculo-seed42-budget1024": 2.220446049250313e-16,
+      "500m-full-baculo-seed42-budget2048": 2.220446049250313e-16,
+      "500m-full-baculo-seed42-budget4096": 1.6653345369377348e-16,
+      "500m-full-baculo-seed43-budget512": 2.220446049250313e-16,
+      "500m-full-baculo-seed43-budget1024": 2.220446049250313e-16,
+      "500m-full-baculo-seed43-budget2048": 1.1102230246251565e-16,
+      "500m-full-baculo-seed43-budget4096": 2.220446049250313e-16,
+      "500m-full-baculo-seed44-budget512": 2.220446049250313e-16,
+      "500m-full-baculo-seed44-budget1024": 1.1102230246251565e-16,
+      "500m-full-baculo-seed44-budget2048": 2.220446049250313e-16,
+      "500m-full-baculo-seed44-budget4096": 1.1102230246251565e-16,
+      "500m-full-general-seed42-budget4096": 2.220446049250313e-16,
+      "500m-full-general-seed43-budget4096": 2.220446049250313e-16,
+      "500m-full-general-seed44-budget4096": 1.6653345369377348e-16,
+      "kmer": 1.1102230246251565e-16
+    },
+    "metrics_per_head": 7,
+    "paired_comparisons": 22,
+    "bootstrap_draws": 2000,
+    "results_sha256": "e6639616473cee01a874e159e253ed6822fd4af5bbc29e40d4c6334ca08684d3"
+  }
+}
