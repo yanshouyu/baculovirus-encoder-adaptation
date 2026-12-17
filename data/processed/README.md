@@ -2,8 +2,8 @@
 
 | Export | Train | Validation | Test | Purpose |
 |---|---:|---:|---:|---|
-| [clean_v3](clean_v3/README.md) | 310 | — | 78 | Fresh grouped 80/20 partition of all 388 curated windows |
-| [clean_v2](clean_v2/README.md) | 233 | 77 | 78 | Original three-way partition for reproducing the October and December studies |
+| [clean_v3](clean_v3/README.md) | 310 | — | 78 | Primary design for the planned probing study, with grouped cross-validation on the training set |
+| [clean_v2](clean_v2/README.md) | 233 | 77 | 78 | Reproduction of the October studies and December 16 endpoint evaluation |
 
 Both exports preserve the same rows and groups. Split membership differs, so keep results and split-specific files separate by version. Existing three-way loaders still default to `clean_v2`.
 

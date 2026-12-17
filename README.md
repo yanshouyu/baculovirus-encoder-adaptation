@@ -1,6 +1,6 @@
 # baculovirus-encoder-adaptation
 
-This repository began as an ECE657D course project on frozen Nucleotide Transformer representations. The completed follow-up study, code, and verification records are consolidated on `main`.
+This repository began as an ECE657D course project on frozen Nucleotide Transformer representations. The planned probing study uses [clean_v3](data/processed/clean_v3/README.md) as its primary train–test design. The October study and [December 16 endpoint evaluation](documents/test-evaluation-2026-12-16/report.md) used `clean_v2`.
 
 ## Reports and recovery
 
@@ -15,7 +15,7 @@ This repository began as an ECE657D course project on frozen Nucleotide Transfor
 | --- | --- |
 | `src/` | Python packages `baculo_tss_probe` and `baculo_adapt` |
 | `scripts/` and `tests/` | Command-line tools, SLURM job files, and regression tests |
-| `data/` | Raw inputs, intermediate files, and [versioned exports](data/processed/clean_v2/README.md) |
+| `data/` | Raw inputs, intermediate files, and [versioned exports](data/processed/README.md) |
 | `notebooks/` | Course preparation and exploratory analysis |
 | `documents/` | Reports, verification artifacts, and project history |
 

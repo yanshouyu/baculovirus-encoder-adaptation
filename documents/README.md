@@ -10,6 +10,7 @@
 
 | Date | Record |
 | --- | --- |
+| December 17 | [Primary train–test design for the planned probing study](../data/processed/clean_v3/README.md#study-design) |
 | December 16 | [Internal test evaluation — adaptation endpoints](test-evaluation-2026-12-16/report.md) |
 | October 25 | [Benchmark retention](retention-2026-10-25/README.md) |
 | October 24 | [Adaptation duration study](adaptation-2026-10-24/README.md) |

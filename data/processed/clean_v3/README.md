@@ -1,5 +1,16 @@
 # Clean AcMNPV dataset, version 3
 
+## Study design
+
+The December 17 design decision establishes `clean_v3` as the primary split for
+the planned probing study across both NTv2 sizes, four adaptation budgets and
+three seeds. Grouped cross-validation within the training set replaces the
+separate validation partition. This makes 310 windows available for development
+and reduces reliance on a single 77-window validation sample. The design stands
+regardless of how the results compare with earlier scores.
+
+## Dataset
+
 On December 17, 2026, all 388 curated windows were repartitioned into train and test.
 Each of the 319 existing groups belongs to exactly one split. There is no separate
 validation file. The sequences, identifiers, labels and group IDs are unchanged from
@@ -19,10 +30,11 @@ validation file. The sequences, identifiers, labels and group IDs are unchanged 
 | Validation | 61 | 16 |
 | Test | 64 | 14 |
 
-This is an internal resplit of previously used data. The new test set includes 48
-windows used to fit the [earlier readouts](../../../documents/test-evaluation-2026-12-16/report.md).
-Scores from those fitted readouts on this split cannot serve as held-out estimates.
-The original studies and three-way dataset loader still use `clean_v2`.
+The [December 16 evaluation](../../../documents/test-evaluation-2026-12-16/report.md)
+preceded this design decision. Its fitted classifiers used 48 windows that now
+belong to the `clean_v3` test set. Scores from those particular classifiers on
+these windows would therefore include training examples. The earlier studies
+and the three-way dataset loader retain `clean_v2`.
 
 ## Reproducibility
 
