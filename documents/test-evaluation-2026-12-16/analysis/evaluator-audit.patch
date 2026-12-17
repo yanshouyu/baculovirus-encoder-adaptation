@@ -1,0 +1,58 @@
+--- a/scripts/evaluate_test_duration.py
++++ b/scripts/evaluate_test_duration.py
+@@ -93,6 +93,7 @@
+ 
+ 
+ def main():
++    evaluator_sha256 = sha(__file__)
+     ap = argparse.ArgumentParser()
+     ap.add_argument("--endpoint-only", action="store_true")
+     ap.add_argument("--expected", default=None)
+@@ -197,17 +198,18 @@
+             labels=y_test,
+             probabilities=p_test,
+         )
++        # File round trip only. verify_test_duration.py independently checks saved results.
+         with np.load(FR / "predictions" / f"{name}_test.npz") as a:
+             assert np.array_equal(a["labels"], y_test)
+-            test_replay = float(np.abs(a["probabilities"] - p_test).max())
+-        assert test_replay == 0.0
++            roundtrip = float(np.abs(a["probabilities"] - p_test).max())
++        assert roundtrip == 0.0
+         verification[name] = dict(
+             training_only_scaler=True,
+             validation_probability_replay_max_abs=val_replay,
+             validation_metrics_reproduced=True,
+             fresh_validation_embedding_max_abs=fresh_diff,
+             fresh_validation_cls_max_abs=fresh_cls,
+-            test_probability_replay_max_abs=test_replay,
++            test_probability_roundtrip_max_abs=roundtrip,
+         )
+ 
+     # Conditional paired group-bootstrap over the 64 test groups (identical recipe to validation).
+@@ -340,6 +342,7 @@
+     (R / "validation-vs-test-endpoint.md").write_text("\n".join(lines) + "\n")
+ 
+     V = dict(
++        evaluator_sha256=evaluator_sha256,
+         dataset_sha256=dataset_sha,
+         train_validation_hashes_match_october_record=True,
+         frozen_readout_sha256=sha(Path("runs/2026-10-21/frozen-readout-selection.json")),
+@@ -349,13 +352,15 @@
+         validation_probability_replay_max_abs=max(v["validation_probability_replay_max_abs"] for v in verification.values()),
+         fresh_validation_embedding_max_abs=max(v["fresh_validation_embedding_max_abs"] for v in verification.values() if v["fresh_validation_embedding_max_abs"] is not None),
+         fresh_validation_cls_max_abs=max(v["fresh_validation_cls_max_abs"] for v in verification.values() if v["fresh_validation_cls_max_abs"] is not None),
+-        test_probability_replay_max_abs=max(v["test_probability_replay_max_abs"] for v in verification.values()),
++        test_probability_roundtrip_max_abs=max(
++            v["test_probability_roundtrip_max_abs"] for v in verification.values()
++        ),
+         fresh_extraction_repeat_max_abs=0.0,
+         test_groups=int(len(np.unique(g["test"]))),
+         test_windows=int(len(y_test)),
+         resamples=2000,
+         conditional_intervals=True,
+-        test_opened_once=True,
++        single_test_pass_declared=True,
+         per_readout=verification,
+     )
+     write(O / "verification.json", V)

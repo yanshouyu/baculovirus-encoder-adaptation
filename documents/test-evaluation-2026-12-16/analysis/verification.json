@@ -1,0 +1,144 @@
+{
+  "dataset_sha256": {
+    "train": "998e6bdf8659e906319179c98bb11b0c23446a9f57fb2310b5bad8721ddaeb40",
+    "validation": "cf57a574aaa279cf2eedcb2050646e3b64228d322ccbe48706c2a9c2def38d7e",
+    "test": "4d3f1779600d68022322e3d0be4aa42d3b80ebaf79e83d7566a37d948907ff52"
+  },
+  "train_validation_hashes_match_october_record": true,
+  "frozen_readout_sha256": "764ce7dc15e4021ee190241bc792ee29aebf816c7b6239b0db41cd1a45cc45cf",
+  "primary_readouts": 15,
+  "states_verified": 24,
+  "before_verified": 4,
+  "validation_probability_replay_max_abs": 3.3306690738754696e-16,
+  "fresh_validation_embedding_max_abs": 3.635883331298828e-05,
+  "fresh_validation_cls_max_abs": 0.00010442733764648438,
+  "test_probability_roundtrip_max_abs": 0.0,
+  "fresh_extraction_repeat_max_abs": 0.0,
+  "test_groups": 64,
+  "test_windows": 78,
+  "resamples": 2000,
+  "conditional_intervals": true,
+  "single_test_pass_declared": true,
+  "per_readout": {
+    "100m_before": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 3.3306690738754696e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 4.76837158203125e-06,
+      "fresh_validation_cls_max_abs": 2.2411346435546875e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "100m-full-baculo-seed42-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 4.76837158203125e-06,
+      "fresh_validation_cls_max_abs": 2.002716064453125e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "100m-full-baculo-seed43-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 4.76837158203125e-06,
+      "fresh_validation_cls_max_abs": 2.4080276489257812e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "100m-full-baculo-seed44-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 4.76837158203125e-06,
+      "fresh_validation_cls_max_abs": 2.47955322265625e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "100m-full-general-seed42-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 3.3974647521972656e-06,
+      "fresh_validation_cls_max_abs": 1.811981201171875e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "100m-full-general-seed43-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 7.152557373046875e-06,
+      "fresh_validation_cls_max_abs": 1.4781951904296875e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "100m-full-general-seed44-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 7.3909759521484375e-06,
+      "fresh_validation_cls_max_abs": 4.4465065002441406e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m_before": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.7755575615628914e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 1.2874603271484375e-05,
+      "fresh_validation_cls_max_abs": 2.8133392333984375e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m-full-baculo-seed42-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.636779683484747e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 1.8864870071411133e-05,
+      "fresh_validation_cls_max_abs": 3.0040740966796875e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m-full-baculo-seed43-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 1.0728836059570312e-05,
+      "fresh_validation_cls_max_abs": 8.237361907958984e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m-full-baculo-seed44-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 1.856684684753418e-05,
+      "fresh_validation_cls_max_abs": 4.482269287109375e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m-full-general-seed42-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 1.5243887901306152e-05,
+      "fresh_validation_cls_max_abs": 6.151199340820312e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m-full-general-seed43-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 2.6226043701171875e-05,
+      "fresh_validation_cls_max_abs": 0.00010442733764648438,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "500m-full-general-seed44-budget4096": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": 3.635883331298828e-05,
+      "fresh_validation_cls_max_abs": 4.696846008300781e-05,
+      "test_probability_roundtrip_max_abs": 0.0
+    },
+    "kmer": {
+      "training_only_scaler": true,
+      "validation_probability_replay_max_abs": 2.220446049250313e-16,
+      "validation_metrics_reproduced": true,
+      "fresh_validation_embedding_max_abs": null,
+      "fresh_validation_cls_max_abs": null,
+      "test_probability_roundtrip_max_abs": 0.0
+    }
+  }
+}

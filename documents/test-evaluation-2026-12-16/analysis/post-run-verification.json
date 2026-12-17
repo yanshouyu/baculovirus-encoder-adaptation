@@ -1,0 +1,33 @@
+{
+  "scope": "Retrospective read-only audit of saved endpoints",
+  "verifier_sha256": "02263c016930c798c2370bc41b8d3c50e16d53bdb7dc00f92ef95cab24decdf8",
+  "provenance_sha256": "6960f6ea35554f9f7e70d7a2ffc5e2b67207cdf756c9e26153d61f1476b56e78",
+  "freeze_entries": 261,
+  "original_hashes_matched": 259,
+  "documented_source_exceptions": [
+    "scripts/evaluate_test_duration.py",
+    "scripts/extract_test_duration.py"
+  ],
+  "endpoint_selections_matched": 12,
+  "readouts": 15,
+  "probabilities_checked": 1170,
+  "strict_absolute_tolerance": 1e-10,
+  "test_probability_replay_max_abs": 3.3306690738754696e-16,
+  "per_readout_max_abs": {
+    "100m-full-baculo-seed42-budget4096": 1.6653345369377348e-16,
+    "100m-full-baculo-seed43-budget4096": 2.220446049250313e-16,
+    "100m-full-baculo-seed44-budget4096": 2.220446049250313e-16,
+    "100m-full-general-seed42-budget4096": 2.220446049250313e-16,
+    "100m-full-general-seed43-budget4096": 2.220446049250313e-16,
+    "100m-full-general-seed44-budget4096": 2.220446049250313e-16,
+    "100m_before": 2.220446049250313e-16,
+    "500m-full-baculo-seed42-budget4096": 3.3306690738754696e-16,
+    "500m-full-baculo-seed43-budget4096": 2.220446049250313e-16,
+    "500m-full-baculo-seed44-budget4096": 2.220446049250313e-16,
+    "500m-full-general-seed42-budget4096": 2.220446049250313e-16,
+    "500m-full-general-seed43-budget4096": 2.220446049250313e-16,
+    "500m-full-general-seed44-budget4096": 3.3306690738754696e-16,
+    "500m_before": 2.220446049250313e-16,
+    "kmer": 2.220446049250313e-16
+  }
+}

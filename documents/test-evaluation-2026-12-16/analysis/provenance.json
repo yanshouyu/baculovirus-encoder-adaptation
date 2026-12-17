@@ -1,0 +1,46 @@
+{
+  "scope": "Retrospective audit only. These hashes do not change the original freeze or establish when the evaluator was edited.",
+  "recorded_utc": "2026-12-16T19:45:35+00:00",
+  "source_exceptions": {
+    "scripts/extract_test_duration.py": {
+      "freeze_sha256": "7a7a031826fc2ffe28d27adeed5545d9aa4ae06bbce6ebacd2a78e54e099632c",
+      "observed_before_audit_edits_sha256": "09260f7bcb76c21c4373ccb9cbc20f9a33c5e3143176d4c6ac1a2913f31dae95",
+      "execution_sha256": "09260f7bcb76c21c4373ccb9cbc20f9a33c5e3143176d4c6ac1a2913f31dae95",
+      "audited_sha256": "09260f7bcb76c21c4373ccb9cbc20f9a33c5e3143176d4c6ac1a2913f31dae95"
+    },
+    "scripts/evaluate_test_duration.py": {
+      "freeze_sha256": "dbf2376f446048fb3def92a83f72ce4b75932d275dedafc75dfb5510e3d2c483",
+      "observed_before_audit_edits_sha256": "10b072f3d554e48fd16c9bc770202fac610c5bcc1d02e6c28b6cf046b41a0fc4",
+      "execution_sha256": null,
+      "audited_sha256": "1fd38b6683dcae27e52a94df3183ce552743d3f57921e507c41d8cafceb9a35a"
+    }
+  },
+  "extractor_evidence": "Execution hash recorded in extraction-metadata.json. The original frozen source was not recovered.",
+  "evaluator_evidence": "No execution hash was logged. The pre-audit copy is the version found during review. The audit patch labels the round trip and single-pass declaration and records the evaluator digest on future executions. It does not reconstruct the frozen source or authenticate the execution version.",
+  "original_verification_sha256": "d7cc6a36c5ce22396c57d12a1f97289f20949128b2f8a264e01d8cca880a076f",
+  "files_sha256": {
+    "documents/test-evaluation-2026-12-16/analysis/freeze-manifest.json": "733238c56471ea211220119edea2fecc37c2a74ce0d2e5f69d4038eff6edb100",
+    "documents/test-evaluation-2026-12-16/analysis/extraction-metadata.json": "f50301ad6a755bfc8699ab12d443123bf9eab2b5230a9ed3ff151224f120a609",
+    "documents/test-evaluation-2026-12-16/protocol-amendment-1.md": "88aa838ee0ecb6c86c21d127cded3da5a4b9058e38ace29e6ae532f55107120b",
+    "runs/2026-12-16-test-evaluation/expected_endpoint_local.json": "7b514ae685ad3fa353313dc4de37b61c6a896a1f8887494faa70cf29bbb344de",
+    "documents/test-evaluation-2026-12-16/analysis/metrics.json": "2b7afd49a126b6a19cdf326557a09b9b4041928f678ff6ee7be17c4780a9fef9",
+    "documents/test-evaluation-2026-12-16/analysis/verification.json": "59a2e6181eaa61eb3f96278e85d60c227677dc8385dbf94a1a27f2fa87836173",
+    "scripts/run_sequence_baselines.py": "abf48639eecee0e18a0f0d2d62050de8ed7b6120eea0be3bff0d2e1876b0ac1b",
+    "runs/2026-12-16-test-evaluation/predictions/100m-full-baculo-seed42-budget4096_test.npz": "6b0b53a3a54f74282a6757ffd5ce21858bace6596102d60f3952912f3aff9250",
+    "runs/2026-12-16-test-evaluation/predictions/100m-full-baculo-seed43-budget4096_test.npz": "06d0580518be33102f9dd89f95e1fd152a0b9368185607f5151e078e5b8cc9db",
+    "runs/2026-12-16-test-evaluation/predictions/100m-full-baculo-seed44-budget4096_test.npz": "4764494237f654ed314f3dc25f3c4ecda9a99d53f0c62f6ac45a6ced7a6bf243",
+    "runs/2026-12-16-test-evaluation/predictions/100m-full-general-seed42-budget4096_test.npz": "8a56283805750bea9461df5d9fe3462b5b8584f459196cd1d900122ee625d8de",
+    "runs/2026-12-16-test-evaluation/predictions/100m-full-general-seed43-budget4096_test.npz": "e051353b84c68531efecf5af3d2709442b1ef03a77810fe9bce7b88027e3e9de",
+    "runs/2026-12-16-test-evaluation/predictions/100m-full-general-seed44-budget4096_test.npz": "624b200e273f65149923ec1ff8eb99d9101e750512a961a49e1436d7010858a6",
+    "runs/2026-12-16-test-evaluation/predictions/100m_before_test.npz": "c149e980c0faf7f3df174ea6ad197ce3b581a6b0513d7dff4a15126c0629632e",
+    "runs/2026-12-16-test-evaluation/predictions/500m-full-baculo-seed42-budget4096_test.npz": "b4001fc76720bc92c51dce631496feee5ba36f1ac0f25d9ee4e0b5ad4ec64e4a",
+    "runs/2026-12-16-test-evaluation/predictions/500m-full-baculo-seed43-budget4096_test.npz": "c464cd1dab82373511207e813243044403cccb122ba357835908849d7fa69d25",
+    "runs/2026-12-16-test-evaluation/predictions/500m-full-baculo-seed44-budget4096_test.npz": "32bf31a26d4ef46f5f77640b74964ba7294847d720c703ea0cf318c7d97583d8",
+    "runs/2026-12-16-test-evaluation/predictions/500m-full-general-seed42-budget4096_test.npz": "0892ddc68e92440948bb899055d7ca0dccfb3c5c353d16f441a5db253d8c0907",
+    "runs/2026-12-16-test-evaluation/predictions/500m-full-general-seed43-budget4096_test.npz": "8fcc6ac2eae698d09f4ec375a8a365ac2075e9243a00855505770c16b690bc7f",
+    "runs/2026-12-16-test-evaluation/predictions/500m-full-general-seed44-budget4096_test.npz": "54c25f96f5301c83dc5b84e5a3b7ec986ca2ef566c4a5a852872fa5f8a5beee3",
+    "runs/2026-12-16-test-evaluation/predictions/500m_before_test.npz": "008e47cd6ac96b1f4064da14be6a5957e64d37c730f9d3f3cacc2aab45d7f0d4",
+    "runs/2026-12-16-test-evaluation/predictions/kmer_test.npz": "72901057dff4fd9052f4aad53cec1790b2de79dc270e30f41e0e2b30c6f23af5",
+    "documents/test-evaluation-2026-12-16/analysis/evaluator-audit.patch": "d2158de5219bb5c3195aae8a1f5cc8ca30c87cdcf7808e0af542cf7c90771739"
+  }
+}
