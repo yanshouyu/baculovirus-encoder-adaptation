@@ -224,6 +224,13 @@ data/**
 !data/processed/clean_v2/*.fasta
 !data/processed/clean_v2/*.json
 !data/processed/clean_v2/README.md
+!data/processed/clean_v3/
+!data/processed/clean_v3/train.csv
+!data/processed/clean_v3/test.csv
+!data/processed/clean_v3/train.fasta
+!data/processed/clean_v3/test.fasta
+!data/processed/clean_v3/manifest.json
+!data/processed/clean_v3/README.md
 
 # checkpoints and logging
 test_trainer/**

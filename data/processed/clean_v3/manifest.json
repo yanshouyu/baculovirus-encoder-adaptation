@@ -1,0 +1,55 @@
+{
+  "dataset_version": "clean_v3",
+  "genome": "NC_001623.1",
+  "source_version": "clean_v2",
+  "source_sha256": {
+    "data/processed/clean_v2/manifest.json": "9f7308b015a0bb916c0c45f7caee93cfa6d268c26099a4c29e3d8ba15745bd8d",
+    "data/processed/clean_v2/train.csv": "998e6bdf8659e906319179c98bb11b0c23446a9f57fb2310b5bad8721ddaeb40",
+    "data/processed/clean_v2/validation.csv": "cf57a574aaa279cf2eedcb2050646e3b64228d322ccbe48706c2a9c2def38d7e",
+    "data/processed/clean_v2/test.csv": "4d3f1779600d68022322e3d0be4aa42d3b80ebaf79e83d7566a37d948907ff52"
+  },
+  "source_rows": 388,
+  "rows": 388,
+  "groups": 319,
+  "policy": "same-strand overlap, same associated ORF, exact/RC duplicate and known cluster groups; opposite-strand overlap allowed",
+  "seed": 20261217,
+  "target_fractions": {
+    "train": 0.8,
+    "test": 0.2
+  },
+  "assignment": "Pool all curated rows and sort by name. Use _holdout on existing groups, choosing the first minimum total absolute class-count deviation among 512 GroupShuffleSplit candidates.",
+  "splits": {
+    "train": {
+      "rows": 310,
+      "labels": {
+        "0": 148,
+        "1": 162
+      },
+      "groups": 255,
+      "rows_by_clean_v2_split": {
+        "test": 64,
+        "train": 185,
+        "validation": 61
+      },
+      "sha256": "15bcd23757a2d4312fa4e9be2d42bedc6e980b7e4584855c9dd42d506959c000",
+      "fasta_sha256": "cbce42d2a8f6d56746028172812bafbdcfc1237dc0a7c00dbf725719c1662cc5"
+    },
+    "test": {
+      "rows": 78,
+      "labels": {
+        "0": 37,
+        "1": 41
+      },
+      "groups": 64,
+      "rows_by_clean_v2_split": {
+        "test": 14,
+        "train": 48,
+        "validation": 16
+      },
+      "sha256": "79e1bbc5bd022c1467e14a41412af5be2e63030204609fcc4b89a4cdf4b3553d",
+      "fasta_sha256": "257ac261572dd73bedc646542500ebfb5cc58854caea008e95f14d74f5504fa0"
+    }
+  },
+  "cross_split_violations": [],
+  "limitations": "Internal repartition of previously used data. Windows in the new test set have prior training, validation or test exposure. This is not an independent replication cohort."
+}
